@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VibeFlix</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1 id="header">VibeFlix</h1>
+
+    <div id="controls">
+      <input
+        type="text"
+        id="searchBar"
+        placeholder="Search for movies..."
+      />
+      <select id="sortBar">
+        <option value="default">Sort by</option>
+        <option value="high-to-low">Rating (High to Low)</option>
+        <option value="low-to-high">Rating (Low to High)</option>
+      </select>
+    </div>
+    
+    <!-- Movie Grid -->
+    <div id="movieGrid">
+      <!-- Example Movie Card -->
+      <div class="movieCard" id="movie1">
+        <img
+          src="download.jfif"
+          class="poster"
+          alt="Movie 1 Poster"
+        />
+        <div class="movieTitle">Inception</div>
+        <div class="rating">⭐ 9.0</div>
+      </div>
+
+      <div class="movieCard" id="movie2">
+        <img
+          src="interstellar.jfif"
+          class="poster"
+          alt="Movie 2 Poster"
+        />
+        <div class="movieTitle">Interstellar</div>
+        <div class="rating">⭐ 8.6</div>
+      </div>
+
+      <div class="movieCard" id="movie3">
+        <img
+          src="https://i.postimg.cc/T1FgZVQV/movie3.jpg"
+          class="poster"
+          alt="Movie 3 Poster"
+        />
+        <div class="movieTitle">Avatar</div>
+        <div class="rating">⭐ 7.9</div>
+      </div>
+
+      <div class="movieCard" id="movie4">
+        <img
+          src="https://i.postimg.cc/sgxVdn6b/movie4.jpg"
+          class="poster"
+          alt="Movie 4 Poster"
+        />
+        <div class="movieTitle">Spider-Man</div>
+        <div class="rating">⭐ 8.2</div>
+      </div>
+
+      <div class="movieCard" id="movie5">
+        <img
+          src="Batman.jpg"
+          class="poster"
+          alt="Movie 5 Poster"
+        />
+        <div class="movieTitle">Batman</div>
+        <div class="rating">⭐ 9.1</div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+                
